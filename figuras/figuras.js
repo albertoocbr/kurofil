@@ -14,8 +14,7 @@
 //   categoria  -> para los filtros (por ejemplo: "Anime", "Animales",
 //                 "Videojuegos", "Decoración", "Llaveros").
 //   tamano     -> opcional. Por ejemplo "12 cm".
-//   precio     -> opcional. Por ejemplo "15 €". Si lo dejas vacío pone
-//                 "Pide precio".
+//   precio     -> ya no se muestra (la página es una muestra, no una tienda).
 //   texto      -> opcional. Una frase sobre la figura.
 //   autor      -> opcional. Quién hizo el diseño (por ejemplo, el usuario
 //                 de MakerWorld). Sale como "Diseño de ...".

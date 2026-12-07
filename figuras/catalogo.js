@@ -1,6 +1,5 @@
 // Pinta el catálogo a partir de window.FIGURAS (figuras/figuras.js).
 (() => {
-  const CONTACT_EMAIL = "kurofil3d@gmail.com";
   // Acepta "fotos" (lista) o "foto" (una sola).
   const figuras = (window.FIGURAS || [])
     .map((f) => f && ({ ...f, fotos: [].concat(f.fotos || f.foto || []).filter(Boolean) }))
@@ -12,11 +11,6 @@
 
   const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const src = (archivo) => `figuras/fotos/${encodeURIComponent(archivo)}`;
-  const mailto = (f) => {
-    const asunto = encodeURIComponent(`Quiero la figura: ${f.nombre}`);
-    const cuerpo = encodeURIComponent(`Hola, me interesa la figura "${f.nombre}".\n\nColor que me gustaría:\nUnidades:\n`);
-    return `mailto:${CONTACT_EMAIL}?subject=${asunto}&body=${cuerpo}`;
-  };
 
   if (!figuras.length) {
     vacio.hidden = false;
@@ -33,10 +27,7 @@
       </button>
       <div class="fig-body">
         <h2 class="fig-name">${esc(f.nombre)}</h2>
-        <p class="fig-meta">${[f.categoria, f.tamano].filter(Boolean).map(esc).join(", ")}</p>
-        <p class="fig-price">${esc(f.precio || "Pide precio")}</p>
-        <a class="fig-cta" href="${mailto(f)}">Pedir esta figura</a>
-      </div>
+        <p class="fig-meta">${[f.categoria, f.tamano].filter(Boolean).map(esc).join(", ")}</p>      </div>
     </li>`).join("");
 
   // Filtros por categoría
@@ -77,8 +68,6 @@
     dialog.querySelector(".dlg-name").textContent = f.nombre;
     dialog.querySelector(".dlg-meta").textContent = [f.categoria, f.tamano].filter(Boolean).join(", ");
     dialog.querySelector(".dlg-text").textContent = f.texto || "";
-    dialog.querySelector(".dlg-price").textContent = f.precio || "Pide precio";
-    dialog.querySelector(".dlg-cta").href = mailto(f);
     const credito = dialog.querySelector(".dlg-credit");
     credito.innerHTML = f.autor
       ? `Diseño de ${f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(f.autor)}</a>` : esc(f.autor)}`
