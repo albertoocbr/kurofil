@@ -33,15 +33,15 @@ window.FIGURAS = [
   },
   {
     nombre: "Donkey Kong",
-    fotos: ["donkey-kong.jpg", "donkey-kong-espalda.jpg"],
+    fotos: ["donkey-kong-frente.jpg", "donkey-kong.jpg", "donkey-kong-espalda.jpg"],
     categoria: "Videojuegos",
     texto: "Con su corbata roja y las letras DK.",
   },
   {
     nombre: "Diddy Kong",
-    fotos: ["diddy-kong.jpg"],
+    fotos: ["diddy-kong-frente.jpg", "diddy-kong.jpg"],
     categoria: "Videojuegos",
-    texto: "Con gorra, camiseta y la cola enroscada.",
+    texto: "Con su gorra, la camiseta con estrella y la cola enroscada.",
   },
   {
     nombre: "Hucha Ditto",
@@ -91,9 +91,9 @@ window.FIGURAS = [
   },
   {
     nombre: "Llavero Cubone",
-    fotos: ["llavero-cubone.jpg"],
+    fotos: ["llavero-cubone-colores.jpg", "llavero-cubone.jpg"],
     categoria: "Llaveros",
-    texto: "La calavera de Cubone en llavero, con su anilla.",
+    texto: "La calavera de Cubone en llavero, con su anilla. En amarillo, blanco o negro.",
   },
   {
     nombre: "Soporte de varitas Reliquias de la Muerte",
