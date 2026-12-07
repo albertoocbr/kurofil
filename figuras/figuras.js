@@ -10,7 +10,7 @@
 //   nombre     -> obligatorio. Cómo se llama la figura.
 //   fotos      -> obligatorio. Lista de fotos dentro de figuras/fotos/,
 //                 entre corchetes. La primera es la que sale en la tarjeta.
-//                 Ejemplo: ["donkey-kong.jpg", "donkey-kong-espalda.jpg"]
+//                 Ejemplo: ["pato-lucas.jpg", "pato-lucas-perfil.jpg"]
 //   categoria  -> para los filtros (por ejemplo: "Anime", "Animales",
 //                 "Videojuegos", "Decoración", "Llaveros").
 //   tamano     -> opcional. Por ejemplo "12 cm".
@@ -25,12 +25,6 @@
 // =====================================================================
 
 window.FIGURAS = [
-  {
-    nombre: "Donkey Kong",
-    fotos: ["donkey-kong-frente.jpg", "donkey-kong.jpg", "donkey-kong-espalda.jpg"],
-    categoria: "Videojuegos",
-    texto: "Con su corbata roja y las letras DK.",
-  },
   {
     nombre: "Diddy Kong",
     fotos: ["diddy-kong-frente.jpg", "diddy-kong.jpg"],
