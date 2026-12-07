@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestras figuras · Kurofil</title>
+  <meta name="description" content="Figuras impresas en 3D por Kurofil. Elige la que te guste y pídela en el color que quieras." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet" />
+  <link rel="icon" href="logo/kurofil-icono.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="boquilla" viewBox="0 0 40 60">
+      <rect x="2" y="0" width="36" height="16" rx="2" fill="currentColor" />
+      <path d="M9 16 H31 L24 34 H16 Z" fill="currentColor" />
+      <path d="M20 40 C 25 47, 26 52, 20 58 C 14 52, 15 47, 20 40 Z" fill="currentColor" />
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <a href="./" class="logo" aria-label="Kurofil, inicio">
+      <span class="wordmark" aria-hidden="true">kurof<span class="wm-i">ı<svg class="wm-dot" aria-hidden="true"><use href="#boquilla" /></svg></span>l</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <a href="./#servicios">Servicios</a>
+      <a href="figuras.html" aria-current="page">Figuras</a>
+      <a href="./#proceso">Cómo funciona</a>
+      <a href="./#preguntas">Preguntas</a>
+      <a href="./#contacto" class="btn btn-light">Pedir presupuesto</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="fig-hero">
+      <h1>Nuestras figuras</h1>
+      <p>Figuras que ya hemos impreso. Si te gusta una, pídela en el color que quieras.</p>
+    </section>
+
+    <section class="band band-white fig-band">
+      <div class="fig-filtros" id="fig-filtros" role="group" aria-label="Filtrar por categoría"></div>
+      <ul class="fig-grid" id="fig-grid"></ul>
+
+      <div class="fig-vacio" id="fig-vacio" hidden>
+        <h2>Estamos haciendo las fotos</h2>
+        <p>Muy pronto verás aquí nuestras figuras. Mientras tanto, puedes verlas en nuestro Instagram o pedirnos la que buscas.</p>
+        <div class="fig-vacio-actions">
+          <a class="btn btn-dark" href="https://www.instagram.com/kurofil3d" target="_blank" rel="noopener">Ver Instagram</a>
+          <a class="btn btn-outline-dark" href="./#contacto">Pedir una figura</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-grey fig-otra">
+      <div class="band-head">
+        <h2>¿Buscas otra figura?</h2>
+        <p>Búscala en MakerWorld y mándanos el enlace. Te decimos precio y plazo.</p>
+      </div>
+      <a class="btn btn-dark" href="./#contacto">Pedir presupuesto</a>
+    </section>
+  </main>
+
+  <dialog class="fig-dialog" id="fig-dialog" aria-label="Figura en grande">
+    <button class="dlg-close" type="button" aria-label="Cerrar">Cerrar</button>
+    <img class="dlg-img" src="" alt="" />
+    <div class="dlg-body">
+      <h2 class="dlg-name"></h2>
+      <p class="dlg-meta"></p>
+      <p class="dlg-text"></p>
+      <p class="dlg-price"></p>
+      <a class="btn btn-dark dlg-cta" href="#">Pedir esta figura</a>
+      <p class="dlg-credit"></p>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="footer-wrap">
+      <p class="footer-word wordmark" aria-hidden="true">kurof<span class="wm-i">ı<svg class="wm-dot" aria-hidden="true"><use href="#boquilla" /></svg></span>l</p>
+    </div>
+    <div class="footer-row">
+      <p>© <span id="year"></span> Kurofil, impresión 3D</p>
+      <p><a href="mailto:kurofil3d@gmail.com">kurofil3d@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/kurofil3d" target="_blank" rel="noopener">@kurofil3d</a></p>
+    </div>
+  </footer>
+
+  <script src="figuras/figuras.js"></script>
+  <script src="figuras/catalogo.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

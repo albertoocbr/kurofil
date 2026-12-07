@@ -4,7 +4,7 @@ const $ = (id) => document.getElementById(id);
 // Abre el programa de correo del cliente con el mensaje ya escrito.
 const CONTACT_EMAIL = "kurofil3d@gmail.com";
 
-$("contact-form").addEventListener("submit", (e) => {
+$("contact-form")?.addEventListener("submit", (e) => {
   e.preventDefault();
   const data = new FormData(e.target);
   const asunto = encodeURIComponent(`Presupuesto impresión 3D - ${data.get("nombre")}`);
