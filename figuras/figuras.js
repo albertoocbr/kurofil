@@ -72,6 +72,24 @@ window.FIGURAS = [
     categoria: "Dibujos animados",
   },
   {
+    nombre: "Desdentao efecto ganchillo",
+    fotos: ["desdentao-ganchillo.jpg"],
+    categoria: "Dibujos animados",
+    texto: "Con textura de punto, como si fuera de ganchillo, y ojos verdes.",
+  },
+  {
+    nombre: "Figura estilo KAWS sentada",
+    fotos: ["kaws-sentado.jpg", "kaws-sentado-lado.jpg"],
+    categoria: "Decoración",
+    texto: "Sentada con las piernas estiradas, en amarillo.",
+  },
+  {
+    nombre: "Figura estilo KAWS sobre maleta",
+    fotos: ["kaws-maleta.jpg", "kaws-maleta-perfil.jpg"],
+    categoria: "Decoración",
+    texto: "Sentada encima de una maleta con ruedas.",
+  },
+  {
     nombre: "Llavero Cubone",
     fotos: ["llavero-cubone.jpg"],
     categoria: "Llaveros",
