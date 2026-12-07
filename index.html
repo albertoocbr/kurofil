@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurofil · Impresión 3D a medida</title>
+  <meta name="description" content="Kurofil: impresión 3D a medida. Imprimimos tus archivos o modelos de MakerWorld en PLA y PETG. Figuras, piezas útiles y llaveros personalizados." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet" />
+  <link rel="icon" href="logo/kurofil-icono.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Símbolo del logo: la boquilla que hace de punto de la i -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="boquilla" viewBox="0 0 40 60">
+      <rect x="2" y="0" width="36" height="16" rx="2" fill="currentColor" />
+      <path d="M9 16 H31 L24 34 H16 Z" fill="currentColor" />
+      <path d="M20 40 C 25 47, 26 52, 20 58 C 14 52, 15 47, 20 40 Z" fill="currentColor" />
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <a href="#" class="logo" aria-label="Kurofil, inicio">
+      <span class="wordmark" aria-hidden="true">kurof<span class="wm-i">ı<svg class="wm-dot" aria-hidden="true"><use href="#boquilla" /></svg></span>l</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#materiales">Materiales</a>
+      <a href="#proceso">Cómo funciona</a>
+      <a href="#presupuesto">Precio</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto" class="btn btn-light">Pedir presupuesto</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- PORTADA: el nombre se imprime capa a capa -->
+    <section class="hero">
+      <div class="print-stage" aria-hidden="true">
+        <div class="print-word wordmark">kurof<span class="wm-i">ı<svg class="wm-dot" aria-hidden="true"><use href="#boquilla" /></svg></span>l</div>
+        <div class="nozzle-line"><span class="nozzle"></span></div>
+      </div>
+      <h1 class="sr-only">Kurofil, impresión 3D a medida</h1>
+      <div class="hero-foot">
+        <p class="hero-lead">Impresión 3D a medida. Nos mandas tu archivo o el enlace de un modelo de MakerWorld, y te devolvemos la pieza hecha.</p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-light">Pedir presupuesto</a>
+          <a href="#presupuesto" class="btn btn-outline-light">Calcular precio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="band band-white">
+      <div class="band-head">
+        <h2>Qué imprimimos</h2>
+        <p>Desde una pieza suelta hasta series cortas.</p>
+      </div>
+      <ul class="service-list">
+        <li>
+          <h3>Llaveros personalizados</h3>
+          <p>Con tu nombre, el logo de tu marca o tu negocio. Ideales para regalos, eventos y tiendas.</p>
+        </li>
+        <li>
+          <h3>Figuras y decoración</h3>
+          <p>Figuras, macetas, lámparas y adornos. Elige un modelo en MakerWorld y te lo imprimimos en el color que quieras.</p>
+        </li>
+        <li>
+          <h3>Piezas útiles</h3>
+          <p>Soportes, organizadores, ganchos y adaptadores para casa, taller o escritorio.</p>
+        </li>
+        <li>
+          <h3>Tu propio archivo</h3>
+          <p>Si ya tienes el diseño, o te lo ha hecho otra persona, nos lo mandas y lo imprimimos tal cual.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- MATERIALES -->
+    <section id="materiales" class="band band-grey">
+      <div class="band-head">
+        <h2>Materiales</h2>
+        <p>Trabajamos con los dos filamentos más usados. Si no sabes cuál elegir, te lo recomendamos nosotros.</p>
+      </div>
+      <div class="materials">
+        <article class="material">
+          <div class="spool" style="--tone:#f2f2f2" aria-hidden="true"></div>
+          <h3>PLA</h3>
+          <p>Fácil, preciso y con buen acabado. El estándar para prototipos y decoración.</p>
+          <dl class="meters">
+            <div><dt>Rigidez</dt><dd><span style="--v:.85"></span></dd></div>
+            <div><dt>Flexibilidad</dt><dd><span style="--v:.15"></span></dd></div>
+            <div><dt>Calor</dt><dd><span style="--v:.25"></span></dd></div>
+          </dl>
+        </article>
+        <article class="material">
+          <div class="spool" style="--tone:#a8a8a8" aria-hidden="true"></div>
+          <h3>PETG</h3>
+          <p>Más resistente a golpes y a la humedad. Bueno para piezas mecánicas y exterior.</p>
+          <dl class="meters">
+            <div><dt>Rigidez</dt><dd><span style="--v:.65"></span></dd></div>
+            <div><dt>Flexibilidad</dt><dd><span style="--v:.35"></span></dd></div>
+            <div><dt>Calor</dt><dd><span style="--v:.5"></span></dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="band band-white">
+      <div class="band-head">
+        <h2>Cómo funciona</h2>
+        <p>Cuatro pasos, del modelo a tu mano.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3>Nos mandas el modelo</h3>
+          <p>Tu archivo STL o 3MF, o el enlace del modelo en MakerWorld. Dinos también color y unidades.</p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3>Te damos precio y plazo</h3>
+          <p>Revisamos el modelo, te recomendamos PLA o PETG y te pasamos un presupuesto cerrado.</p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3>La imprimimos</h3>
+          <p>Laminamos, imprimimos y revisamos cada pieza. Quitamos soportes y repasamos el acabado.</p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">4</span>
+          <h3>La recibes</h3>
+          <p>Recogida en mano o envío. Si algo no encaja, lo hablamos.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PRESUPUESTO -->
+    <section id="presupuesto" class="band band-black">
+      <div class="band-head">
+        <h2>Calcula un precio orientativo</h2>
+        <p>Mueve los controles para hacerte una idea. El precio exacto te lo damos al ver la pieza.</p>
+      </div>
+      <div class="quote">
+        <form id="quote-form" class="quote-form">
+          <fieldset>
+            <legend>Material</legend>
+            <div class="chips">
+              <label><input type="radio" name="material" value="0.03" checked /><span>PLA</span></label>
+              <label><input type="radio" name="material" value="0.035" /><span>PETG</span></label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span class="field-row">Peso aproximado de cada pieza <output id="q-peso-out">100 g</output></span>
+            <input type="range" id="q-peso" min="5" max="1000" step="5" value="100" />
+          </label>
+
+          <fieldset>
+            <legend>Calidad</legend>
+            <div class="chips">
+              <label><input type="radio" name="calidad" value="0.85" /><span>Borrador</span></label>
+              <label><input type="radio" name="calidad" value="1" checked /><span>Normal</span></label>
+              <label><input type="radio" name="calidad" value="1.3" /><span>Alta</span></label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span class="field-row">Unidades</span>
+            <span class="stepper">
+              <button type="button" id="q-menos" aria-label="Una unidad menos">−</button>
+              <input type="number" id="q-uds" min="1" max="500" value="1" inputmode="numeric" />
+              <button type="button" id="q-mas" aria-label="Una unidad más">+</button>
+            </span>
+          </label>
+        </form>
+
+        <div class="quote-result" aria-live="polite">
+          <p class="quote-label">Precio estimado, IVA incluido</p>
+          <p class="price" id="q-precio">0,00 €</p>
+          <p class="quote-detail" id="q-detalle"></p>
+          <a href="#contacto" class="btn btn-light">Pedir el precio exacto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS -->
+    <section id="preguntas" class="band band-white">
+      <div class="band-head">
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Qué archivo necesito?</summary>
+          <p>Un archivo STL o 3MF, o simplemente el enlace del modelo en MakerWorld. No diseñamos piezas desde cero, salvo cosas sencillas como llaveros con nombre o logo.</p>
+        </details>
+        <details>
+          <summary>¿Puedo elegir el color?</summary>
+          <p>Sí, según los filamentos que tengamos en ese momento. Dinos qué color buscas y te decimos las opciones.</p>
+        </details>
+        <details>
+          <summary>¿Hacéis pedidos de muchas unidades?</summary>
+          <p>Sí. A partir de 10 unidades el precio por pieza baja, y más aún a partir de 50.</p>
+        </details>
+        <details>
+          <summary>¿Qué material elijo?</summary>
+          <p>PLA para figuras, decoración y llaveros: buen acabado y más colores. PETG para piezas que tienen que aguantar golpes, humedad o estar al aire libre.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="band band-grey">
+      <div class="band-head">
+        <h2>Cuéntanos tu pieza</h2>
+        <p>Escríbenos con lo que necesitas y te respondemos con precio y plazo.</p>
+      </div>
+      <div class="contact">
+        <form class="contact-form" id="contact-form">
+          <label class="field"><span>Nombre</span><input type="text" name="nombre" autocomplete="name" required /></label>
+          <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required /></label>
+          <label class="field"><span>¿Qué quieres imprimir?</span><textarea name="mensaje" rows="5" required placeholder="Enlace del modelo o qué llavero quieres, color, PLA o PETG, unidades y para cuándo lo necesitas…"></textarea></label>
+          <button type="submit" class="btn btn-dark">Enviar mensaje</button>
+          <p class="form-status" id="contact-status" role="status"></p>
+        </form>
+        <aside class="contact-info">
+          <h3>Correo</h3>
+          <a class="contact-email" href="mailto:kurofil3d@gmail.com">kurofil3d@gmail.com</a>
+          <h3>Redes, como @kurofil3d</h3>
+          <ul class="socials">
+            <li><a href="https://www.instagram.com/kurofil3d" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@kurofil3d" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="https://www.youtube.com/@kurofil3d" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://x.com/kurofil3d" target="_blank" rel="noopener">X</a></li>
+            <li><a href="https://www.facebook.com/kurofil3d" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wrap">
+      <p class="footer-word wordmark" aria-hidden="true">kurof<span class="wm-i">ı<svg class="wm-dot" aria-hidden="true"><use href="#boquilla" /></svg></span>l</p>
+    </div>
+    <div class="footer-row">
+      <p>© <span id="year"></span> Kurofil, impresión 3D</p>
+      <p><a href="mailto:kurofil3d@gmail.com">kurofil3d@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/kurofil3d" target="_blank" rel="noopener">@kurofil3d</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

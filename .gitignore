@@ -1,0 +1,5 @@
+# Ajustes locales de Claude y del sistema
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+.DS_Store

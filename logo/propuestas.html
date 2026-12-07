@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurofil · Propuestas de logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet" />
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Archivo", sans-serif; background: #e9e9e9; color: #000; padding: 40px clamp(16px, 4vw, 56px) 80px; }
+  h1 { font-weight: 900; font-stretch: 125%; font-size: clamp(2rem, 5vw, 3.6rem); letter-spacing: -.03em; line-height: 1; margin-bottom: 10px; }
+  .intro { color: #6e6e6e; max-width: 60ch; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 24px; }
+  .opt { background: #fff; display: grid; grid-template-rows: auto auto 1fr; }
+  .opt header { display: flex; align-items: baseline; gap: 14px; padding: 22px 24px 0; }
+  .opt .n { font-weight: 300; font-stretch: 62%; font-size: 3rem; line-height: .8; }
+  .opt h2 { font-size: 1.35rem; font-weight: 750; }
+  .opt p { padding: 6px 24px 0; color: #2b2b2b; max-width: 56ch; }
+  .tiles { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); margin-top: 20px; }
+  @media (max-width: 640px) { .tiles { grid-template-columns: minmax(0,1fr); } }
+  .tile { display: grid; place-items: center; padding: 28px 16px; min-height: 260px; gap: 14px; container-type: inline-size; min-width: 0; }
+  .tile.light { background: #fff; border-top: 1px solid #e9e9e9; }
+  .tile.dark { background: #000; color: #fff; }
+  .mark { width: 150px; height: 150px; }
+  .lockup { display: flex; align-items: center; gap: .3em; font-weight: 900; font-stretch: 125%; font-size: min(2.2rem, 11cqi); letter-spacing: -.03em; }
+  .lockup svg { width: 1.6em; height: 1.6em; }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; background: #e9e9e9; display: grid; place-items: center; overflow: hidden; }
+  .avatar svg { width: 72px; height: 72px; }
+  .dark .avatar { background: #2b2b2b; }
+  .word { font-weight: 900; font-stretch: 125%; letter-spacing: -.035em; line-height: 1; position: relative; display: inline-block; white-space: nowrap; }
+  .word .i { position: relative; display: inline-block; }
+  .word .noz { position: absolute; left: 50%; bottom: 78%; width: .42em; height: .62em; transform: translateX(-50%); }
+  .word.big { font-size: min(5.4rem, 21cqi); }
+  .word.small { font-size: min(2.4rem, 17cqi); }
+  body { --ink: #000; --paper: #fff; --mid: #6e6e6e; --lines: #8a8a8a; }
+  .dark { --ink: #fff; --paper: #000; --mid: #b9b9b9; }
+  .dark .avatar { --ink: #fff; --paper: #2b2b2b; }
+  .ink { fill: var(--ink); } .paper { fill: var(--paper); } .mid { fill: var(--mid); }
+  .stroke-ink { stroke: var(--ink); } .stroke-paper { stroke: var(--paper); }
+</style>
+</head>
+<body>
+  <h1>Logo Kurofil: cuatro caminos</h1>
+  <p class="intro">Cada propuesta es una idea distinta. Elige la que más te guste, o mezcla cosas de varias, y la pulimos.</p>
+
+  <!-- Símbolos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- 1 · Gato bobina -->
+      <symbol id="gato" viewBox="0 0 200 200">
+        <path class="ink" d="M44 92 L52 26 L96 56 Z" />
+        <path class="ink" d="M156 92 L148 26 L104 56 Z" />
+        <circle class="ink" cx="100" cy="112" r="74" />
+        <circle fill="none" class="stroke-paper" stroke-width="1.6" cx="100" cy="112" r="66" opacity=".55" />
+        <circle fill="none" class="stroke-paper" stroke-width="1.6" cx="100" cy="112" r="61" opacity=".4" />
+        <circle fill="none" class="stroke-paper" stroke-width="1.6" cx="100" cy="112" r="56" opacity=".25" />
+        <ellipse class="paper" cx="74" cy="104" rx="13" ry="16" />
+        <ellipse class="paper" cx="126" cy="104" rx="13" ry="16" />
+        <rect class="ink" x="71.5" y="92" width="5" height="24" rx="2.5" />
+        <rect class="ink" x="123.5" y="92" width="5" height="24" rx="2.5" />
+        <circle class="paper" cx="100" cy="134" r="9" />
+        <circle class="ink" cx="100" cy="134" r="3.4" />
+      </symbol>
+
+      <!-- 2 · K de filamento -->
+      <pattern id="capas" width="10" height="9" patternUnits="userSpaceOnUse">
+        <rect width="10" height="1.6" y="7.4" fill="#8a8a8a" />
+      </pattern>
+      <mask id="k-mask">
+        <g stroke="#fff" stroke-width="34" stroke-linecap="round" fill="none">
+          <path d="M58 64 L58 176" />
+          <path d="M60 132 L142 64" />
+          <path d="M96 112 L146 176" />
+        </g>
+      </mask>
+      <symbol id="k" viewBox="0 0 200 200">
+        <g class="stroke-ink" stroke-width="34" stroke-linecap="round" fill="none">
+          <path d="M58 64 L58 176" />
+          <path d="M60 132 L142 64" />
+          <path d="M96 112 L146 176" />
+        </g>
+        <rect width="200" height="200" fill="url(#capas)" mask="url(#k-mask)" class="layers" />
+        <!-- boquilla imprimiendo la punta -->
+        <rect class="ink" x="134" y="8" width="44" height="16" rx="2" />
+        <path class="ink" d="M146 24 H166 L160 38 H152 Z" />
+        <rect class="mid" x="153" y="38" width="6" height="4" />
+      </symbol>
+
+      <!-- 3 · Boquilla (para el punto de la i) -->
+      <symbol id="boquilla" viewBox="0 0 40 60">
+        <rect class="ink" x="2" y="0" width="36" height="16" rx="2" />
+        <path class="ink" d="M9 16 H31 L24 34 H16 Z" />
+        <path class="ink" d="M20 40 C 25 47, 26 52, 20 58 C 14 52, 15 47, 20 40 Z" />
+      </symbol>
+
+      <!-- 4 · Bobina con ojos -->
+      <symbol id="bobina" viewBox="0 0 200 200">
+        <!-- hilo que sale y saluda -->
+        <path fill="none" class="stroke-ink" stroke-width="6" stroke-linecap="round" d="M150 108 C 176 104, 186 80, 172 66 C 162 56, 150 66, 160 74" />
+        <!-- tambor con hilo enrollado -->
+        <rect class="ink" x="52" y="62" width="96" height="100" rx="6" />
+        <g class="stroke-paper" stroke-width="1.6" opacity=".35">
+          <path d="M52 76 H148 M52 90 H148 M52 132 H148 M52 146 H148" />
+        </g>
+        <!-- pestañas de la bobina -->
+        <rect class="ink" x="34" y="40" width="20" height="144" rx="10" />
+        <rect class="ink" x="146" y="40" width="20" height="144" rx="10" />
+        <!-- ojos -->
+        <circle class="paper" cx="84" cy="110" r="13" />
+        <circle class="paper" cx="116" cy="110" r="13" />
+        <circle class="ink" cx="88" cy="107" r="6" />
+        <circle class="ink" cx="120" cy="107" r="6" />
+        <!-- pies -->
+        <rect class="ink" x="66" y="184" width="22" height="10" rx="5" />
+        <rect class="ink" x="112" y="184" width="22" height="10" rx="5" />
+        <rect class="ink" x="72" y="178" width="10" height="10" />
+        <rect class="ink" x="118" y="178" width="10" height="10" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="grid">
+    <!-- 1 -->
+    <section class="opt">
+      <header><span class="n">1</span><h2>Gato bobina</h2></header>
+      <p>“Kuro” es negro en japonés, y el gato negro (kuroneko) es un símbolo muy reconocible. Aquí la cara del gato es una bobina de filamento vista de frente.</p>
+      <div class="tiles">
+        <div class="tile light">
+          <svg class="mark"><use href="#gato" /></svg>
+          <div class="lockup"><svg><use href="#gato" /></svg>Kurofil</div>
+        </div>
+        <div class="tile dark">
+          <div class="avatar"><svg><use href="#gato" /></svg></div>
+          <div class="lockup"><svg><use href="#gato" /></svg>Kurofil</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="opt">
+      <header><span class="n">2</span><h2>K impresa</h2></header>
+      <p>Una K gruesa con las líneas de capa de una pieza impresa, y la boquilla terminando el último trazo. Seria y técnica, va con el estilo de la web.</p>
+      <div class="tiles">
+        <div class="tile light">
+          <svg class="mark"><use href="#k" /></svg>
+          <div class="lockup"><svg><use href="#k" /></svg>Kurofil</div>
+        </div>
+        <div class="tile dark">
+          <div class="avatar"><svg><use href="#k" /></svg></div>
+          <div class="lockup"><svg><use href="#k" /></svg>Kurofil</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="opt">
+      <header><span class="n">3</span><h2>Solo el nombre</h2></header>
+      <p>Sin dibujo: el nombre es el logo. El punto de la i es una boquilla soltando una gota de filamento. Lo más limpio de las cuatro.</p>
+      <div class="tiles">
+        <div class="tile light">
+          <span class="word big">kurof<span class="i">ı<svg class="noz"><use href="#boquilla" /></svg></span>l</span>
+        </div>
+        <div class="tile dark">
+          <span class="word small">kurof<span class="i">ı<svg class="noz"><use href="#boquilla" /></svg></span>l</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="opt">
+      <header><span class="n">4</span><h2>Bobina con ojos</h2></header>
+      <p>Una mascota nueva: una bobina de filamento con ojos y patitas que saluda con el hilo. Cercana y divertida, buena para redes y pegatinas.</p>
+      <div class="tiles">
+        <div class="tile light">
+          <svg class="mark"><use href="#bobina" /></svg>
+          <div class="lockup"><svg><use href="#bobina" /></svg>Kurofil</div>
+        </div>
+        <div class="tile dark">
+          <div class="avatar"><svg><use href="#bobina" /></svg></div>
+          <div class="lockup"><svg><use href="#bobina" /></svg>Kurofil</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

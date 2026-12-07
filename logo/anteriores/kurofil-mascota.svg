@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Kuro, la mascota de Kurofil">
+  <!-- filamento: sale de la bobina y lo sujeta con la mano levantada -->
+  <path d="M34 128 C 44 70, 120 22, 168 46" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- cuerpo: una gota de filamento fundido -->
+  <path d="M100 52
+           C 132 52, 146 78, 146 108
+           C 146 130, 150 146, 158 160
+           C 163 169, 156 175, 147 171
+           C 138 167, 130 167, 121 172
+           C 110 178, 91 178, 80 172
+           C 71 167, 63 167, 54 171
+           C 45 175, 38 169, 43 160
+           C 51 146, 54 130, 54 108
+           C 54 78, 68 52, 100 52 Z" fill="#3a3a3a"/>
+  <!-- sombra lateral para dar volumen -->
+  <path d="M130 64 C 142 76, 146 92, 146 108 C 146 130, 150 146, 158 160 C 163 169, 156 175, 147 171 C 140 168, 134 167, 128 169 C 136 150, 138 128, 136 104 C 135 88, 133 75, 130 64 Z" fill="#2b2b2b"/>
+  <!-- brazo izquierdo sujetando la bobina -->
+  <path d="M56 112 C 46 114, 40 120, 36 126" fill="none" stroke="#3a3a3a" stroke-width="11" stroke-linecap="round"/>
+  <!-- brazo derecho levantado -->
+  <path d="M143 98 C 154 88, 162 68, 167 50" fill="none" stroke="#2b2b2b" stroke-width="11" stroke-linecap="round"/>
+  <!-- bobina -->
+  <g transform="translate(30 132)">
+    <circle r="15" fill="#fff" stroke="#000" stroke-width="3.5"/>
+    <circle r="10" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="2.2 2"/>
+    <circle r="5.5" fill="#000"/>
+    <circle r="2" fill="#fff"/>
+  </g>
+  <!-- ojos mirando al filamento -->
+  <g>
+    <circle cx="86" cy="92" r="11" fill="#fff"/>
+    <circle cx="112" cy="92" r="11" fill="#fff"/>
+    <circle cx="89" cy="89" r="5" fill="#000"/>
+    <circle cx="115" cy="89" r="5" fill="#000"/>
+    <circle cx="90.6" cy="87.4" r="1.6" fill="#fff"/>
+    <circle cx="116.6" cy="87.4" r="1.6" fill="#fff"/>
+  </g>
+  <!-- boca pequeña -->
+  <path d="M95 112 C 98 115, 102 115, 105 112" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

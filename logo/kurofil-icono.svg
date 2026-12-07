@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kurofil">
+  <rect width="64" height="64" rx="14" fill="#000"/>
+  <g transform="translate(14 6) scale(.9)" fill="#fff">
+    <rect x="2" y="0" width="36" height="16" rx="2"/>
+    <path d="M9 16 H31 L24 34 H16 Z"/>
+    <path d="M20 40 C 25 47, 26 52, 20 58 C 14 52, 15 47, 20 40 Z"/>
+  </g>
+</svg>
