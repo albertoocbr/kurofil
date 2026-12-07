@@ -8,7 +8,9 @@
 //
 //  Campos:
 //   nombre     -> obligatorio. Cómo se llama la figura.
-//   foto       -> obligatorio. Nombre del archivo dentro de figuras/fotos/.
+//   fotos      -> obligatorio. Lista de fotos dentro de figuras/fotos/,
+//                 entre corchetes. La primera es la que sale en la tarjeta.
+//                 Ejemplo: ["crash.jpg", "crash-espalda.jpg"]
 //   categoria  -> para los filtros (por ejemplo: "Anime", "Animales",
 //                 "Videojuegos", "Decoración", "Llaveros").
 //   tamano     -> opcional. Por ejemplo "12 cm".
@@ -23,15 +25,74 @@
 // =====================================================================
 
 window.FIGURAS = [
-  // Ejemplo (bórrale las dos barras // del principio a cada línea para usarlo):
-  // {
-  //   nombre: "Dragón articulado",
-  //   foto: "dragon.jpg",
-  //   categoria: "Animales",
-  //   tamano: "30 cm",
-  //   precio: "12 €",
-  //   texto: "Se mueve entero, cada pieza articulada.",
-  //   autor: "nombre_del_autor",
-  //   enlace: "https://makerworld.com/...",
-  // },
+  {
+    nombre: "Crash Bandicoot",
+    fotos: ["crash.jpg", "crash-espalda.jpg"],
+    categoria: "Videojuegos",
+    texto: "Estilo low poly, impreso en varios colores.",
+  },
+  {
+    nombre: "Donkey Kong",
+    fotos: ["donkey-kong.jpg", "donkey-kong-espalda.jpg"],
+    categoria: "Videojuegos",
+    texto: "Con su corbata roja y las letras DK.",
+  },
+  {
+    nombre: "Diddy Kong",
+    fotos: ["diddy-kong.jpg"],
+    categoria: "Videojuegos",
+    texto: "Con gorra, camiseta y la cola enroscada.",
+  },
+  {
+    nombre: "Hucha Ditto",
+    fotos: ["hucha-ditto.jpg", "hucha-ditto-billete.jpg", "hucha-ditto-tapon.jpg"],
+    categoria: "Videojuegos",
+    texto: "Hucha: las monedas y los billetes entran por la boca y se sacan por el tapón de rosca de abajo.",
+  },
+  {
+    nombre: "Goku Super Saiyan",
+    fotos: ["goku-super-saiyan.jpg"],
+    categoria: "Anime",
+    texto: "Pelo amarillo, pantalón naranja y botas azules.",
+  },
+  {
+    nombre: "Goku pelo blanco",
+    fotos: ["goku-pelo-blanco.jpg", "goku-pelo-blanco-espalda.jpg"],
+    categoria: "Anime",
+    texto: "La misma figura de Goku con el pelo en blanco.",
+  },
+  {
+    nombre: "La Pantera Rosa",
+    fotos: ["pantera-rosa.jpg", "pantera-rosa-perfil.jpg"],
+    categoria: "Dibujos animados",
+  },
+  {
+    nombre: "Pato Lucas",
+    fotos: ["pato-lucas.jpg", "pato-lucas-perfil.jpg"],
+    categoria: "Dibujos animados",
+  },
+  {
+    nombre: "Llavero Cubone",
+    fotos: ["llavero-cubone.jpg"],
+    categoria: "Llaveros",
+    texto: "La calavera de Cubone en llavero, con su anilla.",
+  },
+  {
+    nombre: "Soporte de varitas Reliquias de la Muerte",
+    fotos: ["soporte-varitas.jpg", "soporte-varitas-estanteria.jpg"],
+    categoria: "Decoración",
+    texto: "Expositor para varitas de Harry Potter. Las varitas no se incluyen.",
+  },
+  {
+    nombre: "Oso calado",
+    fotos: ["oso-calado.jpg"],
+    categoria: "Decoración",
+    texto: "Oso con el cuerpo calado, en amarillo.",
+  },
+  {
+    nombre: "Conejo low poly",
+    fotos: ["conejo-low-poly.jpg"],
+    categoria: "Decoración",
+    texto: "Pequeño conejo geométrico.",
+  },
 ];
